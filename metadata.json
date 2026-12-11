@@ -1,0 +1,6 @@
+{
+  "name": "DulceCloud · Demo",
+  "description": "Prototipo web navegable de DulceCloud para archivos en memoria y distribución de betas de Dulce Universe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
